@@ -5,4 +5,4 @@ Welcome to the CodeyzDjangoStat wiki!
 
 ## Prepare environment
 
-`export DJANGO_SETTINGS_MODULE=config.settings`
+`export DJANGO_SETTINGS_MODULE=project.settings`
